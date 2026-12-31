@@ -11,7 +11,7 @@
 Teknik Informatika · Sekolah Tinggi Teknologi Bontang<br>
 Dosen: Ir. Abadi Nugroho, S.Kom., M.Kom.
 
-[🎬 **Tonton Video Demo**](LINK_YOUTUBE)
+[🎬 **Tonton Video Demo**](https://youtu.be/GrcP6aN1ovM)
 
 </div>
 
